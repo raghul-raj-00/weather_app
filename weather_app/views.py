@@ -6,7 +6,7 @@ def main(request):
     weather_data = None
     if request.method == 'POST':
         city = request.POST.get('city')
-        api_key='60350b589960b9af43f65103b82a5dce'
+        api_key='keys'
         url=f'https://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}&units=metric'
         res = requests.get(url)
         data= res.json()
